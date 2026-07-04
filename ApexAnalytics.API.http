@@ -1,0 +1,6 @@
+@ApexAnalytics.API_HostAddress = http://localhost:5228
+
+GET {{ApexAnalytics.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
