@@ -17,7 +17,10 @@ builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowAll", policy =>
     {
-        policy.AllowAnyOrigin()
+        policy.WithOrigins(
+                "http://localhost:4200",
+                "https://apex-analytics-client.onrender.com"
+              )
               .AllowAnyMethod()
               .AllowAnyHeader();
     });
